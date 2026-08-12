@@ -1,3 +1,5 @@
+
+
 # 一个关于 Tauri 自动更新的 demo
 
 ## ⚠️ 拉取项目之后需要先在 tauri.conf.json 中配置`endpoints`和`pubkey`
@@ -26,7 +28,7 @@ Tauri + Vue 3
 
 设置一个 updater 属性，属性的层级（位于 tauri 字段下）在紫色框内
 
-需要设置`active`字段为`ture`，并且由于我们需要用自定义更新，所以将`dialog`设置为`false`，其他字段说明在[官网](https://tauri.app/zh-cn/v1/guides/distribution/updater)
+需要设置`active`字段为`true`，并且由于我们需要用自定义更新，所以将`dialog`设置为`false`，其他字段说明在[官网](https://tauri.app/zh-cn/v1/guides/distribution/updater)
 
 2. 设置更新密钥
 
